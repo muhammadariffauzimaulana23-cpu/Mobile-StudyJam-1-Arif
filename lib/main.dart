@@ -30,13 +30,7 @@ class ProfilePage extends StatelessWidget {
   final String prodi = 'Sains Data';
   final String semester = 'Semester 1 (satu)';
 
-  static const List<String> minat = [
-    'Programming',
-    'Mobile Development',
-    'Technology',
-    'Music',
-    'Soccer',
-  ];
+  static const List<String> minat = ['Novel', 'Technology', 'Music', 'Soccer'];
 
   @override
   Widget build(BuildContext context) {
@@ -112,9 +106,7 @@ class ProfilePage extends StatelessWidget {
                   title: 'Tentang Saya',
                   icon: Icons.person_outline,
                   child: const Text(
-                    'Halo! Saya adalah mahasiswa yang tertarik '
-                    'dengan dunia teknologi, pemrograman, dan '
-                    'pengembangan aplikasi mobile.',
+                    'Halo! Saya Arif, mahasiswa Sains Data yang tertarik dengan teknologi, pemrograman, dan pengembangan aplikasi mobile.',
                     style: TextStyle(fontSize: 14, height: 1.6),
                   ),
                 ),
