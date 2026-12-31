@@ -70,6 +70,16 @@ lib/
 ## Coba Ubah Data Sendiri
 Buka `lib/profil.dart`, ubah nilai `nama`, `programStudi`, `semester`, dan `minat` pada `profilUtama` sesuai data kamu sendiri, lalu tekan **Save** atau **`r`** di terminal untuk melihat hasilnya langsung di layar!
 
+## Hasil Aplikasi Arif
+
+### Tampilan Bagian Atas
+
+![Profil App 1](screenshots/profil-app-1.png)
+
+### Tampilan Bagian Bawah
+
+![Profil App 2](screenshots/profil-app-2.png)
+
 ## Pengumpulan Tugas ke GitHub
 
 Nama repositori pengumpulan tugas: **`SJ1-MobileDev-GDGoCPENS`**
